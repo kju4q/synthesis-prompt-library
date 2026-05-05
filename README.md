@@ -4,7 +4,7 @@ The prompts I run on my own Claude chat history every week. Stop using past chat
 
 > Your chat history isn't a log. It's data about you.
 
-This repo is the prompt library. The [video that started it](https://www.instagram.com/reel/DX-OeqoxCeT/?igsh=MmtyeGx6cm1rdGRp) (link TBD) walks through the three prompts I run every Sunday. This goes deeper.
+This repo is the prompt library. The [video that started it](https://www.instagram.com/reel/DX-OeqoxCeT/?igsh=MmtyeGx6cm1rdGRp) walks through the three prompts I run every Sunday. This goes deeper.
 
 ## Quick start
 
